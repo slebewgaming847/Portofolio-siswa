@@ -1,55 +1,146 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beranda | Orang Keren</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Portofolio Zimran</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        <h2 class="logo">Zimraan Shadiq</h2>
-        <nav>
-            <a href="index.html" class="aktif">Beranda</a>
-            <a href="profil.html">Profil</a>
-            <a href="kontak.html">Kontak</a>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">ZIM<span>RAN.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
         </nav>
     </header>
 
-    <main>
-        <section class="hero">
-            <div class="hero-teks">
-                <p class="sapaan">SELAMAT DATANG DI WEBSITE SAYA</p>
-                <h1>Halo, saya <span>Zimraan Shadiq </span></h1>
-                <p>Saya adalah Siswa X PPLG di SMKN 1 DEPOK.
-                Saya tertarik pada Komputer dan senang mempelajari hal baru.</p>
-                <a href="profil.html" class="tombol">Kenali Saya</a>
-            </div>
-            <div class="hero-foto">
-                <img src="img/foto.jpg" alt="Foto profil saya">
-            </div>
-        </section>
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">HALO, SELAMAT DATANG!</p>
+            <h1>Halo, Saya <span>Zimran</span></h1>
+            <h2>Pelajar <span>X PPLG</span></h2>
+            <p>
+                Saya adalah siswa PPLG yang memiliki minat
+                dalam dunia komputer dan teknologi.
+                Saya senang mempelajari hal-hal baru
+                seputar teknologi.
+            </p>
 
-        <section class="konten">
-            <h2 class="judul">Tentang Saya</h2>
-            <p>saya zimraan shadiq dari x pplg</p>
-        </section>
+            <a href="#about" class="btn">Kenali Saya</a>
+        </div>
 
-        <section class="konten">
-            <h2 class="judul">Hobi &amp; Minat</h2>
-            <div class="kartu-wadah">
-                <article class="kartu">
-                    <h3>HOBI 1</h3>
-                    <p>mendengar musik</p>
-                </article>
-                <article class="kartu">
-                    <h3>HOBI 2</h3>
-                    <p>Bermain game</p>
-                </article>
+        <div class="hero-image">
+            <div class="circle">
+                <div class="computer">💻</div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
-    <footer><p>&copy; 2026 Zimraan Shadiq. All Rights Reserved.</p></footer>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2 class="section-title">Tentang <span>Saya</span></h2>
+
+        <div class="about-card">
+            <h3>Perkenalkan, Saya Zimran</h3>
+            <p>
+                Saya merupakan siswa kelas X PPLG.
+                Saya memiliki ketertarikan terhadap komputer
+                dan teknologi. Saya juga senang mendengarkan
+                musik di waktu luang.
+                Saya ingin terus belajar dan mengembangkan
+                kemampuan di bidang teknologi.
+            </p>
+
+            <div class="biodata">
+                <p><strong>Nama:</strong> Zimran</p>
+                <p><strong>Kelas:</strong> X PPLG</p>
+                <p><strong>Hobi:</strong> Mendengar musik</p>
+                <p><strong>Minat:</strong> Komputer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills-section">
+        <h2 class="section-title">Keahlian <span>Saya</span></h2>
+
+        <div class="skill-container">
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>Kemampuan Komputer</h3>
+                <p>
+                    Memiliki minat dan kemampuan
+                    dalam penggunaan komputer
+                    serta teknologi.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>Teknologi</h3>
+                <p>
+                    Tertarik mempelajari perkembangan
+                    teknologi dan dunia digital.
+                </p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">📚</div>
+                <h3>Belajar</h3>
+                <p>
+                    Terus berusaha menambah
+                    pengetahuan dan kemampuan baru.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Proyek <span>Saya</span></h2>
+
+        <div class="project-card">
+            <div class="project-icon">🖥️</div>
+            <h3>Website Portofolio Pribadi</h3>
+            <p>
+                Website pribadi yang dibuat untuk
+                memperkenalkan diri, minat, hobi,
+                dan keahlian saya.
+            </p>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <h2 class="section-title">Hubungi <span>Saya</span></h2>
+
+        <div class="contact-card">
+            <p>
+                Terima kasih sudah mengunjungi
+                website portofolio saya!
+            </p>
+            <p class="contact-name">Zimran | X PPLG</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Zimran. All Rights Reserved.</p>
+        <p>Made with ❤️ and HTML & CSS</p>
+    </footer>
+
 </body>
 </html>
