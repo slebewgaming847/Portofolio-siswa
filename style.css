@@ -1,0 +1,175 @@
+/* Reset dasar */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5F7FA;
+    color: #334155;
+    line-height: 1.6;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: #1E3A5F;
+    color: #fff;
+}
+.logo { font-size: 22px; }
+nav { display: flex; gap: 25px; }
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color .2s ease;
+}
+nav a:hover, nav a.aktif { color: #F59E0B; }
+
+/* Beranda */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 55px 9%;
+    background: #2C5282;
+    color: #fff;
+}
+.hero-teks { max-width: 600px; }
+.sapaan {
+    margin-bottom: 10px;
+    color: #FDE68A;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+.hero h1 { margin-bottom: 15px; font-size: 42px; line-height: 1.2; }
+.hero h1 span { color: #F59E0B; }
+.hero-teks > p:not(.sapaan) { margin-bottom: 25px; }
+.hero-foto img {
+    display: block;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid #fff;
+}
+.tombol {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #F59E0B;
+    color: #1E3A5F;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background .2s ease, transform .2s ease;
+}
+.tombol:hover { background: #FBBF24; transform: translateY(-2px); }
+.konten { padding: 35px 9%; }
+.judul {
+    display: table;
+    margin-bottom: 18px;
+    padding-bottom: 6px;
+    color: #1E3A5F;
+    border-bottom: 3px solid #F59E0B;
+}
+.konten > p { max-width: 900px; }
+.kartu-wadah { display: flex; gap: 20px; }
+.kartu {
+    flex: 1;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+.kartu h3 { margin-bottom: 8px; color: #2C5282; }
+
+/* Profil dan kontak */
+.halaman { width: min(900px, 86%); margin: 40px auto 55px; }
+.judul-halaman {
+    display: table;
+    margin-bottom: 25px;
+    padding-bottom: 7px;
+    color: #1E3A5F;
+    border-bottom: 4px solid #F59E0B;
+}
+.profil-atas {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+.foto-profil {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+.bagian-profil { margin: 28px 0; }
+.tabel-wadah { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 12px 15px; border: 1px solid #cbd5e1; text-align: left; }
+th { background: #1E3A5F; color: #fff; }
+tr:nth-child(even) td { background: #edf2f7; }
+.daftar { padding-left: 25px; }
+.daftar li { margin: 7px 0; }
+
+/* Kontak */
+.pengantar-kontak { margin-top: -12px; margin-bottom: 22px; }
+.kotak-putih {
+    margin: 20px 0;
+    padding: 25px;
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(30, 58, 95, .05);
+}
+.kotak-putih h2 { margin-bottom: 15px; color: #1E3A5F; }
+form label { display: block; margin: 13px 0 5px; font-weight: bold; }
+form input, form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #94a3b8;
+    border-radius: 6px;
+    font: inherit;
+}
+form input:focus, form textarea:focus { outline: 2px solid #2C5282; border-color: #2C5282; }
+form textarea { resize: vertical; }
+form button {
+    margin-top: 16px;
+    padding: 11px 25px;
+    background: #F59E0B;
+    color: #1E3A5F;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+form button:hover { background: #FBBF24; }
+.info-kontak ul { padding-left: 22px; }
+.info-kontak li { margin: 9px 0; }
+.info-kontak a { color: #2C5282; }
+.catatan { margin-top: 12px; color: #64748b; font-size: 13px; }
+
+/* Footer */
+footer { padding: 18px; background: #1E3A5F; color: #fff; text-align: center; }
+
+/* Tampilan HP */
+@media (max-width: 700px) {
+    .header { flex-direction: column; gap: 12px; padding: 17px 5%; }
+    nav { gap: 20px; }
+    .hero { flex-direction: column-reverse; text-align: center; padding: 40px 7%; }
+    .hero h1 { font-size: 32px; }
+    .hero-foto img { width: 180px; height: 180px; }
+    .konten { padding: 28px 7%; }
+    .kartu-wadah { flex-direction: column; }
+    .profil-atas { flex-direction: column; align-items: flex-start; }
+    .foto-profil { width: 200px; height: 200px; }
+    .halaman { width: 90%; margin-top: 30px; }
+}
